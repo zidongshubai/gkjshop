@@ -1,0 +1,22 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-top: 100rpx;
+}
+.wrap .logo {
+  width: 200rpx;
+  height: 200rpx;
+  margin-bottom: 100rpx;
+}
+.wrap .logo image {
+  width: 100%;
+  height: 100%;
+}
+.wrap .login-form {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px;
+}
+

@@ -1,0 +1,20 @@
+/* less 变量 */
+/* var a = 12; */
+/* int b = 12; */
+.less-cnt {
+  background-color: #f00;
+}
+.title {
+  width: 220px;
+  height: 150px;
+  padding: 5px;
+  border: 5px solid #000;
+  color: #f00;
+}
+.cnt .list .item {
+  color: #f00;
+}
+.cnt .bottom .sub-title {
+  color: #f00;
+}
+

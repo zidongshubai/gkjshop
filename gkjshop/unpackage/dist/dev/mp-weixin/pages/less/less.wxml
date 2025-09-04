@@ -1,0 +1,1 @@
+<view><view>less 的学习</view><view class="less-cnt">less-cnt less 基本学习</view><view class="title">我的标题</view><view class="cnt"><view class="list"><view class="item">我的内层的元素</view></view><view class="bottom"><view class="sub-title">我的子标题</view></view></view></view>
